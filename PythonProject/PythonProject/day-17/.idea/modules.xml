@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../../../cs50x/.idea/cs50x.iml" filepath="$PROJECT_DIR$/../../../cs50x/.idea/cs50x.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../../day-17/.idea/day-17.iml" filepath="$PROJECT_DIR$/../../../day-17/.idea/day-17.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../../day-18/.idea/day-18.iml" filepath="$PROJECT_DIR$/../../../day-18/.idea/day-18.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../../day-19/.idea/day-19.iml" filepath="$PROJECT_DIR$/../../../day-19/.idea/day-19.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../../day-20/.idea/day-20.iml" filepath="$PROJECT_DIR$/../../../day-20/.idea/day-20.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/day17.iml" filepath="$PROJECT_DIR$/.idea/day17.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../../day-17/quiz-game-start/.idea/quiz-game-start.iml" filepath="$PROJECT_DIR$/../../../day-17/quiz-game-start/.idea/quiz-game-start.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../../PythonProject1/snake game/.idea/snake game.iml" filepath="$PROJECT_DIR$/../../../PythonProject1/snake game/.idea/snake game.iml" />
+    </modules>
+  </component>
+</project>
